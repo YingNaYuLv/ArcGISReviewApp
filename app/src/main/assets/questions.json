@@ -1,0 +1,1789 @@
+[
+  {
+    "id": 1,
+    "chapterId": 1,
+    "chapterTitle": "第一章 ArcGIS Engine 基础与 OMD 对象模型图",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "利用 ArcGIS Engine 可以用来开发以下何种平台的应用？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "移动端"
+      },
+      {
+        "key": "B",
+        "text": "Web 端"
+      },
+      {
+        "key": "C",
+        "text": "桌面端"
+      },
+      {
+        "key": "D",
+        "text": "云端"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "referenceAnswer": null,
+    "explanation": null
+  },
+  {
+    "id": 2,
+    "chapterId": 1,
+    "chapterTitle": "第一章 ArcGIS Engine 基础与 OMD 对象模型图",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "以下 GIS 平台中哪个是开源的？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "MapInfo"
+      },
+      {
+        "key": "B",
+        "text": "SuperMap"
+      },
+      {
+        "key": "C",
+        "text": "CityStar"
+      },
+      {
+        "key": "D",
+        "text": "QGIS"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "referenceAnswer": null,
+    "explanation": null
+  },
+  {
+    "id": 3,
+    "chapterId": 1,
+    "chapterTitle": "第一章 ArcGIS Engine 基础与 OMD 对象模型图",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "下面哪一个 ArcGIS Engine 的类库中，包含了核心几何对象，如点、线、多边形及其几何类型和定义？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Display 类库"
+      },
+      {
+        "key": "B",
+        "text": "Carto 类库"
+      },
+      {
+        "key": "C",
+        "text": "Geometry 类库"
+      },
+      {
+        "key": "D",
+        "text": "SystemUI 类库"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "referenceAnswer": null,
+    "explanation": null
+  },
+  {
+    "id": 4,
+    "chapterId": 1,
+    "chapterTitle": "第一章 ArcGIS Engine 基础与 OMD 对象模型图",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "下面类库中，哪一个需要 ArcGIS 空间分析扩展模块许可或 ArcGIS Engine 运行时空间分析选项许可？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "GeoAnalyst 类库"
+      },
+      {
+        "key": "B",
+        "text": "GlobeCore 类库"
+      },
+      {
+        "key": "C",
+        "text": "System 类库"
+      },
+      {
+        "key": "D",
+        "text": "SpatialAnalyst 类库"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "referenceAnswer": null,
+    "explanation": null
+  },
+  {
+    "id": 5,
+    "chapterId": 1,
+    "chapterTitle": "第一章 ArcGIS Engine 基础与 OMD 对象模型图",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "以下符号在 OMD（对象模型图）中代表了何种关系？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": "images/q05.png",
+    "options": [
+      {
+        "key": "A",
+        "text": "组成关系"
+      },
+      {
+        "key": "B",
+        "text": "对应关系"
+      },
+      {
+        "key": "C",
+        "text": "继承关系"
+      },
+      {
+        "key": "D",
+        "text": "关联关系"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "referenceAnswer": null,
+    "explanation": null
+  },
+  {
+    "id": 6,
+    "chapterId": 1,
+    "chapterTitle": "第一章 ArcGIS Engine 基础与 OMD 对象模型图",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "在 OMD 图中，二维的阴影矩形表示“鸟”是一个什么类？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": "images/q06.png",
+    "options": [
+      {
+        "key": "A",
+        "text": "抽象类"
+      },
+      {
+        "key": "B",
+        "text": "具象类"
+      },
+      {
+        "key": "C",
+        "text": "组件类"
+      },
+      {
+        "key": "D",
+        "text": "普通类"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "referenceAnswer": null,
+    "explanation": "OMD 三种类对比：\n• 抽象类（二维有阴影矩形）：不能实例化，无对象实例;\n• 普通类（三维无阴影矩形）：不能直接用 new 创建，必须通过其他对象的方法或属性间接创建（因此第 13 题中 D 为普通类，写 new D() 一定错误）；\n• 组件类 CoClass（三维有阴影矩形）：可以直接使用 new 关键字创建对象。"
+  },
+  {
+    "id": 7,
+    "chapterId": 1,
+    "chapterTitle": "第一章 ArcGIS Engine 基础与 OMD 对象模型图",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "组件类（CoClass）在 OMD 图中用哪种图示表示？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "三维无阴影的矩形"
+      },
+      {
+        "key": "B",
+        "text": "二维有阴影的矩形"
+      },
+      {
+        "key": "C",
+        "text": "二维无阴影的矩形"
+      },
+      {
+        "key": "D",
+        "text": "三维有阴影的矩形"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "referenceAnswer": null,
+    "explanation": "OMD 三种类对比：\n• 抽象类（二维有阴影矩形）：不能实例化，无对象实例;\n• 普通类（三维无阴影矩形）：不能直接用 new 创建，必须通过其他对象的方法或属性间接创建（因此第 13 题中 D 为普通类，写 new D() 一定错误）；\n• 组件类 CoClass（三维有阴影矩形）：可以直接使用 new 关键字创建对象。"
+  },
+  {
+    "id": 8,
+    "chapterId": 1,
+    "chapterTitle": "第一章 ArcGIS Engine 基础与 OMD 对象模型图",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "在 OMD 图中，下图表示什么含义？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": "images/q08.png",
+    "options": [
+      {
+        "key": "A",
+        "text": "方法"
+      },
+      {
+        "key": "B",
+        "text": "函数"
+      },
+      {
+        "key": "C",
+        "text": "属性"
+      },
+      {
+        "key": "D",
+        "text": "字段"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "referenceAnswer": null,
+    "explanation": "OMD 图标：哑铃图标表示属性（空心半框哑铃为保存对象引用，实心方块哑铃为保存对象的值或拷贝）；箭头图标表示方法；圆圈连线（棒棒糖）表示接口。"
+  },
+  {
+    "id": 9,
+    "chapterId": 1,
+    "chapterTitle": "第一章 ArcGIS Engine 基础与 OMD 对象模型图",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "在 OMD 图中，如下图形表示什么含义？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": "images/q09.png",
+    "options": [
+      {
+        "key": "A",
+        "text": "属性，保存了一个对象的值或者拷贝"
+      },
+      {
+        "key": "B",
+        "text": "属性，保存了一个对象的引用"
+      },
+      {
+        "key": "C",
+        "text": "方法，表示不可以直接引用"
+      },
+      {
+        "key": "D",
+        "text": "接口"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "referenceAnswer": null,
+    "explanation": "OMD 图标：哑铃图标表示属性（空心半框哑铃为保存对象引用，实心方块哑铃为保存对象的值或拷贝）；箭头图标表示方法；圆圈连线（棒棒糖）表示接口。"
+  },
+  {
+    "id": 10,
+    "chapterId": 1,
+    "chapterTitle": "第一章 ArcGIS Engine 基础与 OMD 对象模型图",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "在排查“缺少程序集引用”或“无法嵌入互操作类型”报错时，如果不知道出错的类（如 RasterMathOpsClass）属于哪一个 .dll 文件，最规范的查询方式是？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "在操作系统注册表中搜索该类名"
+      },
+      {
+        "key": "B",
+        "text": "在 ArcGIS Engine 帮助文档中检索该类名，查看其所属的程序集（Assembly）与命名空间"
+      },
+      {
+        "key": "C",
+        "text": "将 ArcGIS 安装目录下的所有 .dll 一次性全部引入项目"
+      },
+      {
+        "key": "D",
+        "text": "在 Visual Studio 的“工具箱”面板中搜索该类名"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "referenceAnswer": null,
+    "explanation": "在 ArcGIS Engine 帮助文档中按类名查找，确认其程序集和命名空间。"
+  },
+  {
+    "id": 11,
+    "chapterId": 1,
+    "chapterTitle": "第一章 ArcGIS Engine 基础与 OMD 对象模型图",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "关于 ArcGIS Engine 开发中“在项目里添加 .dll 引用”与“在代码最上头添加 using 语句”的作用，下列说法正确的是？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "只要在代码最上头写上 using 语句，无须添加 .dll 引用也能正常编译"
+      },
+      {
+        "key": "B",
+        "text": "只要添加了 .dll 引用，不写 using 且不加命名空间前缀也能直接写简短类名"
+      },
+      {
+        "key": "C",
+        "text": "添加 .dll 引用是项目调用该类库的前提，using 语句则用于省去书写冗长命名空间前缀的麻烦"
+      },
+      {
+        "key": "D",
+        "text": "using 语句仅对系统自带类库有效，对 ArcGIS Engine 类库无效"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "referenceAnswer": null,
+    "explanation": "程序集引用使项目能够使用该库的类型；using 允许在代码中省略命名空间前缀。"
+  },
+  {
+    "id": 12,
+    "chapterId": 1,
+    "chapterTitle": "第一章 ArcGIS Engine 基础与 OMD 对象模型图",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "在 Visual Studio 中向项目新添加一个 ArcGIS Engine 的 .dll 类库引用后，之所以直接写 new xxxClass() 往往会触发“无法嵌入互操作类型”报错，是因为该引用的“嵌入互操作类型”属性默认值为？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Null"
+      },
+      {
+        "key": "B",
+        "text": "Auto"
+      },
+      {
+        "key": "C",
+        "text": "False"
+      },
+      {
+        "key": "D",
+        "text": "True"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "referenceAnswer": null,
+    "explanation": "题设所指的 Visual Studio 配置会将相关互操作引用的“嵌入互操作类型”设为 True。"
+  },
+  {
+    "id": 13,
+    "chapterId": 1,
+    "chapterTitle": "第一章 ArcGIS Engine 基础与 OMD 对象模型图",
+    "type": "MULTI_CHOICE",
+    "isCodeQuestion": true,
+    "stem": "A 和 B 为普通类对象，C 为组件类对象，D 为一普通类，下面代码中一定错误的是：（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "A = B.writeA()"
+      },
+      {
+        "key": "B",
+        "text": "A = C.write"
+      },
+      {
+        "key": "C",
+        "text": "A = new D()"
+      },
+      {
+        "key": "D",
+        "text": "C = new D()"
+      }
+    ],
+    "answer": [
+      "C",
+      "D"
+    ],
+    "referenceAnswer": null,
+    "explanation": "OMD 三种类对比：\n• 抽象类（二维有阴影矩形）：不能实例化，无对象实例;\n• 普通类（三维无阴影矩形）：不能直接用 new 创建，必须通过其他对象的方法或属性间接创建（因此第 13 题中 D 为普通类，写 new D() 一定错误）；\n• 组件类 CoClass（三维有阴影矩形）：可以直接使用 new 关键字创建对象。"
+  },
+  {
+    "id": 14,
+    "chapterId": 2,
+    "chapterTitle": "第二章 ArcGIS Engine 控件与地图文档",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "下图所示的属性设置界面，属于 ArcGIS Engine 中的哪一个控件？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": "images/q14.png",
+    "options": [
+      {
+        "key": "A",
+        "text": "ToolbarControl"
+      },
+      {
+        "key": "B",
+        "text": "TOCControl"
+      },
+      {
+        "key": "C",
+        "text": "LicenseControl"
+      },
+      {
+        "key": "D",
+        "text": "MapControl"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "referenceAnswer": null,
+    "explanation": null
+  },
+  {
+    "id": 15,
+    "chapterId": 2,
+    "chapterTitle": "第二章 ArcGIS Engine 控件与地图文档",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "在 ArcGIS Engine 开发过程中，下面方法哪一个可以获取到 Map 对象？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "从 MapControl 对象的 Map 属性获取"
+      },
+      {
+        "key": "B",
+        "text": "从 FeatureLayer 对象的 Map 属性获取"
+      },
+      {
+        "key": "C",
+        "text": "利用 IMapControl2 接口的 GetMap() 方法获取"
+      },
+      {
+        "key": "D",
+        "text": "利用 IMapControl2 接口的 CheckMxFile() 方法获取"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "referenceAnswer": null,
+    "explanation": null
+  },
+  {
+    "id": 16,
+    "chapterId": 2,
+    "chapterTitle": "第二章 ArcGIS Engine 控件与地图文档",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "下面哪项不是 IMapControl2 接口中用于在 MapControl 控件上追踪图形的方法？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "TrackRectangle()"
+      },
+      {
+        "key": "B",
+        "text": "TrackCircle()"
+      },
+      {
+        "key": "C",
+        "text": "TrackPolygon()"
+      },
+      {
+        "key": "D",
+        "text": "TrackCancel()"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "referenceAnswer": null,
+    "explanation": "IMapControl2 提供 TrackRectangle()、TrackLine()、TrackPolygon()、TrackCircle() 等交互追踪图形方法；TrackCancel 并非 IMapControl2 的方法（对应 ITrackCancel 取消监听接口）。"
+  },
+  {
+    "id": 17,
+    "chapterId": 2,
+    "chapterTitle": "第二章 ArcGIS Engine 控件与地图文档",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "在保存地图文档时用到的 Save() 或者 SaveAs() 方法，是哪个接口中的？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "IMap"
+      },
+      {
+        "key": "B",
+        "text": "IMapControl2"
+      },
+      {
+        "key": "C",
+        "text": "IActiveView"
+      },
+      {
+        "key": "D",
+        "text": "IMapDocument"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "referenceAnswer": null,
+    "explanation": null
+  },
+  {
+    "id": 18,
+    "chapterId": 2,
+    "chapterTitle": "第二章 ArcGIS Engine 控件与地图文档",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "在下面 ArcGIS Engine 提供的控件中，可以展示图层列表与图例信息的控件是？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "MapControl"
+      },
+      {
+        "key": "B",
+        "text": "SceneControl"
+      },
+      {
+        "key": "C",
+        "text": "TOCControl"
+      },
+      {
+        "key": "D",
+        "text": "ToolbarControl"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "referenceAnswer": null,
+    "explanation": "TOCControl 用于显示地图的图层列表和图例信息。"
+  },
+  {
+    "id": 19,
+    "chapterId": 2,
+    "chapterTitle": "第二章 ArcGIS Engine 控件与地图文档",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "在下面 ArcGIS Engine 提供的控件中，可以放置各种工具按钮（如提供地图缩放、漫游移动等交互工具）的控件是？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "MapControl"
+      },
+      {
+        "key": "B",
+        "text": "SceneControl"
+      },
+      {
+        "key": "C",
+        "text": "TOCControl"
+      },
+      {
+        "key": "D",
+        "text": "ToolbarControl"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "referenceAnswer": null,
+    "explanation": "ToolbarControl 可承载缩放、漫游等交互工具。"
+  },
+  {
+    "id": 20,
+    "chapterId": 2,
+    "chapterTitle": "第二章 ArcGIS Engine 控件与地图文档",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "在下面 ArcGIS Engine 提供的控件中，用于显示三维地理场景的控件是？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "MapControl"
+      },
+      {
+        "key": "B",
+        "text": "SceneControl"
+      },
+      {
+        "key": "C",
+        "text": "PageLayoutControl"
+      },
+      {
+        "key": "D",
+        "text": "LicenseControl"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "referenceAnswer": null,
+    "explanation": "SceneControl 用于显示三维地理场景。"
+  },
+  {
+    "id": 21,
+    "chapterId": 2,
+    "chapterTitle": "第二章 ArcGIS Engine 控件与地图文档",
+    "type": "MULTI_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "下面哪些控件需要设置 Buddy（伙伴控件）属性？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "TOCControl"
+      },
+      {
+        "key": "B",
+        "text": "MapControl"
+      },
+      {
+        "key": "C",
+        "text": "PageLayoutControl"
+      },
+      {
+        "key": "D",
+        "text": "ToolbarControl"
+      }
+    ],
+    "answer": [
+      "A",
+      "D"
+    ],
+    "referenceAnswer": null,
+    "explanation": "TOCControl 和 ToolbarControl 属于框架控件，需设置 Buddy（伙伴控件）属性才能协同工作；TOCControl 的 Buddy 可以是 MapControl、PageLayoutControl、SceneControl 或 GlobeControl，但不能是 ToolbarControl。"
+  },
+  {
+    "id": 22,
+    "chapterId": 3,
+    "chapterTitle": "第三章 几何对象与空间参考",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": true,
+    "stem": "根据帮助文档中提供的 C# 方法签名，关于第四个参数 asRatio 的作用，以下描述最合理的是？（）",
+    "codeSnippet": "public void ConstructAlong(ICurve curve, esriSegmentExtension extension, double distance, bool asRatio)",
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "它决定了超出曲线长度时是否沿切线延伸"
+      },
+      {
+        "key": "B",
+        "text": "它决定了 distance 参数代表的是绝对长度，还是曲线总长度的比例"
+      },
+      {
+        "key": "C",
+        "text": "它决定了生成的点是在曲线上还是曲线外"
+      },
+      {
+        "key": "D",
+        "text": "它决定了输入的 curve 是否可以被修改"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "referenceAnswer": null,
+    "explanation": null
+  },
+  {
+    "id": 23,
+    "chapterId": 3,
+    "chapterTitle": "第三章 几何对象与空间参考",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "要使用 AddPoint 方法向多点（Multipoint）对象中新增一个点，需要使用哪个接口？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "IPointCollection"
+      },
+      {
+        "key": "B",
+        "text": "IGeometryCollection"
+      },
+      {
+        "key": "C",
+        "text": "IPoint"
+      },
+      {
+        "key": "D",
+        "text": "ISegmentCollection"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "referenceAnswer": null,
+    "explanation": null
+  },
+  {
+    "id": 24,
+    "chapterId": 3,
+    "chapterTitle": "第三章 几何对象与空间参考",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "多点对象有很多构造方法，要使用这些方法，需要使用哪个接口？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "IPointCollection"
+      },
+      {
+        "key": "B",
+        "text": "IConstructPoint"
+      },
+      {
+        "key": "C",
+        "text": "IConstructMultipoint"
+      },
+      {
+        "key": "D",
+        "text": "IMultipoint"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "referenceAnswer": null,
+    "explanation": null
+  },
+  {
+    "id": 25,
+    "chapterId": 3,
+    "chapterTitle": "第三章 几何对象与空间参考",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "当一个 Polygon 被赋值给了 IGeometryCollection 接口，它会变成哪种几何对象的集合？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Ring"
+      },
+      {
+        "key": "B",
+        "text": "Line"
+      },
+      {
+        "key": "C",
+        "text": "Point"
+      },
+      {
+        "key": "D",
+        "text": "Polyline"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "referenceAnswer": null,
+    "explanation": "Polyline 由 Path 构成，Polygon 由 Ring（闭合的 Path）构成，Path 和 Ring 又由 Segment 构成。因此将 Polygon 转为 IGeometryCollection 得到的是 Ring 的集合。"
+  },
+  {
+    "id": 26,
+    "chapterId": 3,
+    "chapterTitle": "第三章 几何对象与空间参考",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": true,
+    "stem": "已知 PointClass 类没有实现 IPointCollection 接口。执行以下 C# 代码后，变量 pCol 的结果是？（）",
+    "codeSnippet": "IPoint pPt = new PointClass();\nIPointCollection pCol = pPt as IPointCollection;",
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "编译阶段直接报错，程序无法生成"
+      },
+      {
+        "key": "B",
+        "text": "运行到第二行时程序崩溃并抛出异常"
+      },
+      {
+        "key": "C",
+        "text": "转换不报错，但 pCol 的值为 null"
+      },
+      {
+        "key": "D",
+        "text": "自动创建一个仅含该点的点集对象赋给 pCol"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "referenceAnswer": null,
+    "explanation": "按题设该对象没有实现目标接口，as 转换失败时得到 null。"
+  },
+  {
+    "id": 27,
+    "chapterId": 3,
+    "chapterTitle": "第三章 几何对象与空间参考",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "在 ArcGIS Engine 的几何模型中，直接构成路径（Path）和环（Ring）的几何对象是？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Polyline"
+      },
+      {
+        "key": "B",
+        "text": "Polygon"
+      },
+      {
+        "key": "C",
+        "text": "Segment"
+      },
+      {
+        "key": "D",
+        "text": "Envelope"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "referenceAnswer": null,
+    "explanation": "Path 和 Ring 都由 Segment 构成。"
+  },
+  {
+    "id": 28,
+    "chapterId": 3,
+    "chapterTitle": "第三章 几何对象与空间参考",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "下面的对象中，哪一个没有 Envelope 属性？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Polyline"
+      },
+      {
+        "key": "B",
+        "text": "Polygon"
+      },
+      {
+        "key": "C",
+        "text": "Ring"
+      },
+      {
+        "key": "D",
+        "text": "RgbColor"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "referenceAnswer": null,
+    "explanation": "前三项是几何对象，RgbColor 是颜色对象。"
+  },
+  {
+    "id": 29,
+    "chapterId": 3,
+    "chapterTitle": "第三章 几何对象与空间参考",
+    "type": "MULTI_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "Segment（片段）包含哪几种类型？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Line（线段）"
+      },
+      {
+        "key": "B",
+        "text": "CircularArc（圆弧）"
+      },
+      {
+        "key": "C",
+        "text": "EllipticArc（椭圆弧）"
+      },
+      {
+        "key": "D",
+        "text": "BezierCurve（贝塞尔曲线）"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "referenceAnswer": null,
+    "explanation": null
+  },
+  {
+    "id": 30,
+    "chapterId": 3,
+    "chapterTitle": "第三章 几何对象与空间参考",
+    "type": "TRUE_FALSE",
+    "isCodeQuestion": false,
+    "stem": "Ring 类继承了 Path 类，Ring 实际上就是闭合的 Path。（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "正确",
+        "text": "正确"
+      },
+      {
+        "key": "错误",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "正确"
+    ],
+    "referenceAnswer": null,
+    "explanation": "Polyline 由 Path 构成，Polygon 由 Ring（闭合的 Path）构成，Path 和 Ring 又由 Segment 构成。因此将 Polygon 转为 IGeometryCollection 得到的是 Ring 的集合。"
+  },
+  {
+    "id": 31,
+    "chapterId": 3,
+    "chapterTitle": "第三章 几何对象与空间参考",
+    "type": "TRUE_FALSE",
+    "isCodeQuestion": false,
+    "stem": "Polyline 由 Path 构成，Path 由 Segment 构成。（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "正确",
+        "text": "正确"
+      },
+      {
+        "key": "错误",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "正确"
+    ],
+    "referenceAnswer": null,
+    "explanation": "Polyline 由 Path 构成，Polygon 由 Ring（闭合的 Path）构成，Path 和 Ring 又由 Segment 构成。因此将 Polygon 转为 IGeometryCollection 得到的是 Ring 的集合。"
+  },
+  {
+    "id": 32,
+    "chapterId": 3,
+    "chapterTitle": "第三章 几何对象与空间参考",
+    "type": "TRUE_FALSE",
+    "isCodeQuestion": false,
+    "stem": "每一个几何对象都包含一个 Envelope 对象。（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "正确",
+        "text": "正确"
+      },
+      {
+        "key": "错误",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "正确"
+    ],
+    "referenceAnswer": null,
+    "explanation": null
+  },
+  {
+    "id": 33,
+    "chapterId": 4,
+    "chapterTitle": "第四章 地图、图层、元素与页面布局",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "以下哪个接口不属于地图对象（Map）的主要接口？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "IMap 接口"
+      },
+      {
+        "key": "B",
+        "text": "IGraphicsContainer 接口"
+      },
+      {
+        "key": "C",
+        "text": "IFeatureLayer 接口"
+      },
+      {
+        "key": "D",
+        "text": "IActiveView 接口"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "referenceAnswer": null,
+    "explanation": "Map 和 PageLayout 都实现了 IGraphicsContainer 接口，用于管理图形或框架元素（AddElement、DeleteElement、UpdateElement 等）。"
+  },
+  {
+    "id": 34,
+    "chapterId": 4,
+    "chapterTitle": "第四章 地图、图层、元素与页面布局",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "所有图层类都实现的接口是？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "IFeatureLayer"
+      },
+      {
+        "key": "B",
+        "text": "ILayer"
+      },
+      {
+        "key": "C",
+        "text": "IGeoFeatureLayer"
+      },
+      {
+        "key": "D",
+        "text": "IRasterLayer"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "referenceAnswer": null,
+    "explanation": null
+  },
+  {
+    "id": 35,
+    "chapterId": 4,
+    "chapterTitle": "第四章 地图、图层、元素与页面布局",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "在 OMD 图中，所有图层对象共同的父类是？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Layer"
+      },
+      {
+        "key": "B",
+        "text": "MapLayer"
+      },
+      {
+        "key": "C",
+        "text": "FeatureLayer"
+      },
+      {
+        "key": "D",
+        "text": "AbstractLayer"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "referenceAnswer": null,
+    "explanation": null
+  },
+  {
+    "id": 36,
+    "chapterId": 4,
+    "chapterTitle": "第四章 地图、图层、元素与页面布局",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "栅格图层的 IRasterLayer 接口中，用于从文件路径创建栅格图层的方法是？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "CreateFromDataset()"
+      },
+      {
+        "key": "B",
+        "text": "CreateFromFilePath()"
+      },
+      {
+        "key": "C",
+        "text": "Renderer()"
+      },
+      {
+        "key": "D",
+        "text": "ColumnCount()"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "referenceAnswer": null,
+    "explanation": null
+  },
+  {
+    "id": 37,
+    "chapterId": 4,
+    "chapterTitle": "第四章 地图、图层、元素与页面布局",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "Element 对象分为图形元素和框架元素，以下哪个不属于图形元素？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "LineElement"
+      },
+      {
+        "key": "B",
+        "text": "MapFrame"
+      },
+      {
+        "key": "C",
+        "text": "MarkerElement"
+      },
+      {
+        "key": "D",
+        "text": "TextElement"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "referenceAnswer": null,
+    "explanation": "Element 分为图形元素（GraphicElement，如点、线、面、文本元素）和框架元素（FrameElement，如 MapFrame、MapSurroundFrame，作为容器存在）。"
+  },
+  {
+    "id": 38,
+    "chapterId": 4,
+    "chapterTitle": "第四章 地图、图层、元素与页面布局",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "在 ArcGIS Engine 中，将同一个 FeatureLayerClass 图层对象赋值给 ILayer 接口时可以设置图层名称和可见性，赋值给 IFeatureLayer 接口时可以绑定要素类，赋值给 IGeoFeatureLayer 接口时可以设置渲染器。同一个类的对象赋值给不同接口后能实现不同的功能，这主要体现了面向对象编程的什么特点？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "封装性"
+      },
+      {
+        "key": "B",
+        "text": "继承性"
+      },
+      {
+        "key": "C",
+        "text": "多态性"
+      },
+      {
+        "key": "D",
+        "text": "单例性"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "referenceAnswer": null,
+    "explanation": "同一对象通过不同接口提供不同的行为，体现多态。"
+  },
+  {
+    "id": 39,
+    "chapterId": 4,
+    "chapterTitle": "第四章 地图、图层、元素与页面布局",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": true,
+    "stem": "已知栅格图层类 RasterLayerClass 没有实现矢量要素图层接口 IFeatureLayer。若对一个栅格图层对象执行强制类型转换，会出现什么结果？（）",
+    "codeSnippet": "IFeatureLayer pFeatLyr = (IFeatureLayer)pRasterLayer;",
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "运行到该行时报错，抛出无效类型转换异常"
+      },
+      {
+        "key": "B",
+        "text": "运行不报错，栅格图层会自动转换为矢量要素图层"
+      },
+      {
+        "key": "C",
+        "text": "运行不报错，pFeatLyr 自动获取地图中的第一个矢量图层"
+      },
+      {
+        "key": "D",
+        "text": "Visual Studio 会自动为 RasterLayerClass 动态生成 IFeatureLayer 接口实现"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "referenceAnswer": null,
+    "explanation": "按题设底层对象未实现 IFeatureLayer，强制转换会抛出无效类型转换异常。"
+  },
+  {
+    "id": 40,
+    "chapterId": 4,
+    "chapterTitle": "第四章 地图、图层、元素与页面布局",
+    "type": "MULTI_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "以下哪些 FeatureLayer 实现的接口可以完成查询操作？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "IFeatureLayer"
+      },
+      {
+        "key": "B",
+        "text": "IFeatureSelection"
+      },
+      {
+        "key": "C",
+        "text": "IGeoFeatureLayer"
+      },
+      {
+        "key": "D",
+        "text": "ILayerFields"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "referenceAnswer": null,
+    "explanation": "IFeatureLayer.Search()（常规查询返回游标）、IFeatureSelection.SelectFeatures()（查询并高亮选中）、IGeoFeatureLayer.SearchDisplayFeatures()（支持连接表字段的查询）均可用于要素图层的查询操作。"
+  },
+  {
+    "id": 41,
+    "chapterId": 5,
+    "chapterTitle": "第五章 地图符号化与专题图渲染",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "HSV 颜色模型中，H、S 和 V 依次代表什么？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "色调（色相）、饱和度、明度"
+      },
+      {
+        "key": "B",
+        "text": "色调（色相）、饱和度、透明度"
+      },
+      {
+        "key": "C",
+        "text": "饱和度、色调（色相）、明度"
+      },
+      {
+        "key": "D",
+        "text": "饱和度、色调（色相）、透明度"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "referenceAnswer": null,
+    "explanation": null
+  },
+  {
+    "id": 42,
+    "chapterId": 5,
+    "chapterTitle": "第五章 地图符号化与专题图渲染",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "若需要根据起止颜色生成渐变的颜色带，需要用到以下哪个类？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "PresetColorRamp"
+      },
+      {
+        "key": "B",
+        "text": "RandomColorRamp"
+      },
+      {
+        "key": "C",
+        "text": "MultiPartColorRamp"
+      },
+      {
+        "key": "D",
+        "text": "AlgorithmicColorRamp"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "referenceAnswer": null,
+    "explanation": "AlgorithmicColorRamp 根据起止颜色通过算法生成渐变色带；RandomColorRamp 通过指定 HSV（色相、饱和度、明度）的上下限范围随机生成色带。"
+  },
+  {
+    "id": 43,
+    "chapterId": 5,
+    "chapterTitle": "第五章 地图符号化与专题图渲染",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "随机颜色带（RandomColorRamp）中，随机颜色产生是通过哪种颜色模型确定的？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "HSV"
+      },
+      {
+        "key": "B",
+        "text": "HLS"
+      },
+      {
+        "key": "C",
+        "text": "RGB"
+      },
+      {
+        "key": "D",
+        "text": "Gray"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "referenceAnswer": null,
+    "explanation": "AlgorithmicColorRamp 根据起止颜色通过算法生成渐变色带；RandomColorRamp 通过指定 HSV（色相、饱和度、明度）的上下限范围随机生成色带。"
+  },
+  {
+    "id": 44,
+    "chapterId": 5,
+    "chapterTitle": "第五章 地图符号化与专题图渲染",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "若要修饰一个面状区域，需要使用哪种符号类型？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "MarkerSymbol"
+      },
+      {
+        "key": "B",
+        "text": "LineSymbol"
+      },
+      {
+        "key": "C",
+        "text": "PolygonSymbol"
+      },
+      {
+        "key": "D",
+        "text": "FillSymbol"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "referenceAnswer": null,
+    "explanation": "修饰面状要素使用的是填充符号 FillSymbol。"
+  },
+  {
+    "id": 45,
+    "chapterId": 5,
+    "chapterTitle": "第五章 地图符号化与专题图渲染",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "若要对图层中每一个不同的属性值设置一种独特的符号，需要使用哪种渲染方式？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "比例符号化"
+      },
+      {
+        "key": "B",
+        "text": "唯一值符号化"
+      },
+      {
+        "key": "C",
+        "text": "分级色彩符号化"
+      },
+      {
+        "key": "D",
+        "text": "统计图表符号化"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "referenceAnswer": null,
+    "explanation": null
+  },
+  {
+    "id": 46,
+    "chapterId": 5,
+    "chapterTitle": "第五章 地图符号化与专题图渲染",
+    "type": "SINGLE_CHOICE",
+    "isCodeQuestion": false,
+    "stem": "IUniqueValueRenderer 接口中的哪个方法可以为某个属性值设置唯一符号？（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "AddValue()"
+      },
+      {
+        "key": "B",
+        "text": "AddItem()"
+      },
+      {
+        "key": "C",
+        "text": "set_Field()"
+      },
+      {
+        "key": "D",
+        "text": "AddField()"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "referenceAnswer": null,
+    "explanation": null
+  },
+  {
+    "id": 47,
+    "chapterId": 5,
+    "chapterTitle": "第五章 地图符号化与专题图渲染",
+    "type": "TRUE_FALSE",
+    "isCodeQuestion": false,
+    "stem": "SimpleMarkerSymbol、SimpleLineSymbol、SimpleFillSymbol 中都有几种预设的符号类型，用来完成对点、线、面的基本修饰。（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "正确",
+        "text": "正确"
+      },
+      {
+        "key": "错误",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "正确"
+    ],
+    "referenceAnswer": null,
+    "explanation": null
+  },
+  {
+    "id": 48,
+    "chapterId": 5,
+    "chapterTitle": "第五章 地图符号化与专题图渲染",
+    "type": "TRUE_FALSE",
+    "isCodeQuestion": false,
+    "stem": "ArcGIS Engine 无法通过统计图表来渲染要素，若要实现该功能，需借助第三方库。（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "正确",
+        "text": "正确"
+      },
+      {
+        "key": "错误",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "错误"
+    ],
+    "referenceAnswer": null,
+    "explanation": "ArcGIS Engine 原生支持通过 IChartRenderer（配合 PieChartSymbol、BarChartSymbol 等）实现统计图表渲染，无需借助第三方库。"
+  },
+  {
+    "id": 49,
+    "chapterId": 5,
+    "chapterTitle": "第五章 地图符号化与专题图渲染",
+    "type": "TRUE_FALSE",
+    "isCodeQuestion": false,
+    "stem": "若想获取到某个要素图层的游标，并且通过该游标访问到该要素图层中的每个要素，可通过查询实现，此时的查询条件应设置为空。（）",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [
+      {
+        "key": "正确",
+        "text": "正确"
+      },
+      {
+        "key": "错误",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "正确"
+    ],
+    "referenceAnswer": null,
+    "explanation": null
+  },
+  {
+    "id": 50,
+    "chapterId": 6,
+    "chapterTitle": "第六章 空间数据管理",
+    "type": "SHORT_ANSWER",
+    "isCodeQuestion": false,
+    "stem": "简述“混合型空间数据库”与“集成型空间数据库”在存储架构上的核心区别，并各举一例说明其优缺点。",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [],
+    "answer": [],
+    "referenceAnswer": "1. 混合型空间数据库（早期过渡架构）：\n• 存储架构：将非空间属性数据存储在关系数据库管理系统（RDBMS）中，而将空间几何图形数据单独存储在操作系统文件系统中，两者通过特定标识码（ID）进行关联。\n• 典型代表：早期 CAD 或传统 GIS 平台外挂关系数据库的架构（如早期 ArcInfo Coverage、MapInfo、GeoStar 等通过接口外接 Oracle / SQL Server 存储属性表；注：传统纯 Shapefile 的 .shp + .dbf 均存于文件系统，严格属于文件管理阶段，常作为文件与属性分离的早期对照）。\n• 优缺点：优点是几何文件读写直观，无需复杂的空间数据库扩展引擎；局限是图形与属性分离存储，容易发生 ID 失配，缺乏统一的数据库事务（ACID）与多用户并发控制。\n\n2. 集成型空间数据库（现代主流架构）：\n• 存储架构：将空间几何字段（以 BLOB 或数据库原生 Geometry 空间类型存储）与非空间属性字段统一集成存储在同一个数据库管理系统（RDBMS / ORDBMS）的同一张表中。\n• 典型代表：ArcGIS Enterprise Geodatabase（企业级地理数据库 / SDE）、PostGIS、Oracle Spatial。\n• 优缺点：图形与属性可实现原子级同步事务提交，原生支持 SQL 空间查询、空间索引、用户权限隔离与备份恢复，是现代企业级 GIS 与 WebGIS 的标准数据底座。",
+    "explanation": null
+  },
+  {
+    "id": 51,
+    "chapterId": 6,
+    "chapterTitle": "第六章 空间数据管理",
+    "type": "SHORT_ANSWER",
+    "isCodeQuestion": false,
+    "stem": "ArcGIS Geodatabase 包含哪四种核心存储形态？请从存储载体、容量上限、并发能力及跨平台/产品兼容性四个维度对比个人地理数据库（Personal GDB）与文件地理数据库（File GDB）。",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [],
+    "answer": [],
+    "referenceAnswer": "1. 四种核心存储形态：\n• 个人地理数据库（Personal Geodatabase，.mdb）\n• 文件地理数据库（File Geodatabase，.gdb）\n• 企业级地理数据库（Enterprise Geodatabase，RDBMS + .sde 连接）\n• 移动地理数据库（Mobile Geodatabase，基于 SQLite 的 .geodatabase）\n\n2. Personal GDB 与 File GDB 对比：\n• 存储载体：Personal GDB 基于单个 Microsoft Access（.mdb）文件；File GDB 是由一系列专有二进制文件构成的操作系统文件夹（.gdb）。\n• 容量上限：Personal GDB 整库最大受限于 2 GB（超过 250 ~ 500 MB 后性能明显下降）；File GDB 单表默认上限 1 TB（通过配置可扩展至 256 TB），读写性能优异。\n• 并发能力：Personal GDB 仅支持多读单写（整库级锁定）；File GDB 支持多读以及按要素类/数据集粒度的单写。\n• 平台与产品兼容性：Personal GDB 底层绑定微软 32 位 Jet 4.0 引擎，仅限在 Windows 平台的 32 位应用程序进程中运行（如 ArcMap 或编译为 x86 的 ArcGIS Engine 程序），在纯 64 位架构的 ArcGIS Pro 中已被淘汰不再支持；File GDB 支持 Windows / Linux 跨平台及 32/64 位环境，全面兼容 ArcGIS Engine 与 ArcGIS Pro，是单机与中小团队首选本机格式。",
+    "explanation": null
+  },
+  {
+    "id": 52,
+    "chapterId": 6,
+    "chapterTitle": "第六章 空间数据管理",
+    "type": "SHORT_ANSWER",
+    "isCodeQuestion": false,
+    "stem": "在 Geodatabase 的逻辑组织层级中，对象类（ObjectClass）、独立要素类（Standalone FeatureClass）与要素数据集（FeatureDataset）三者之间有什么关系与区别？什么业务场景下必须创建 FeatureDataset？",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [],
+    "answer": [],
+    "referenceAnswer": "1. ObjectClass 与 FeatureClass 的关系：\n• ObjectClass 是存储非空间数据的纯属性表（每一行是一个 Object）；\n• FeatureClass 继承自 ObjectClass，在属性表基础上额外包含了空间几何字段（Shape 列，每一行是一个 Feature），且同一要素类内的几何类型（如点、多点、线、面等）必须一致。\n\n2. 独立要素类与要素数据集（FeatureDataset）的区别：\n• 独立要素类：直接创建在工作空间（Workspace）根目录下，无需放入要素数据集，适合仅做简单图形存储、空间查询或制图展示的场景。\n• 要素数据集（FeatureDataset）：是存放多个要素类的逻辑容器，具有硬性空间参考约束——其内部所有要素类强制共用同一个 SpatialReference（包括坐标系、坐标域 Domain 与容差）。\n\n3. 必须创建 FeatureDataset 的场景：\n• 当多个要素类之间需要构建拓扑（Topology）、几何网络（Geometric Network）、网络数据集（Network Dataset）或地形（Terrain）时，必须将这些要素类存放在同一个 FeatureDataset 中，以确保坐标精度与空间边界严格对齐。",
+    "explanation": null
+  },
+  {
+    "id": 53,
+    "chapterId": 6,
+    "chapterTitle": "第六章 空间数据管理",
+    "type": "SHORT_ANSWER",
+    "isCodeQuestion": false,
+    "stem": "为什么严禁直接使用 Microsoft Access 软件修改或删除个人地理数据库（.mdb）中的业务表结构？在通过代码将外部数据写入 Geodatabase 要素类时，遇到哪些特殊字段必须跳过普通属性赋值？",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [],
+    "answer": [],
+    "referenceAnswer": "1. 严禁直接用 Access 修改 .mdb 物理表的原因：\n• 个人地理数据库（.mdb）底层除了业务要素表外，还包含 GDB_Items、GDB_ItemRelationships、GDB_GeomColumns、GDB_SpatialRefs 等系统元信息表与空间索引表，业务表与系统元数据表之间存在强绑定关系。\n• 若直接在 Access 界面中改表名、删改字段，会破坏系统元数据的一致性，导致 ArcGIS 无法识别甚至损坏整个地理数据库。因此必须通过 ArcCatalog 或 ArcObjects 接口（如 IFeatureWorkspace、IDataset）进行操作。\n\n2. 代码写入属性循环时应跳过的特殊字段：\n• 系统主键字段（esriFieldTypeOID）：如 OBJECTID / OBJECTID_1，由数据库自增生成维护，不可手动写入；\n• 空间几何字段（esriFieldTypeGeometry）：如 Shape 列，不建议在普通属性循环中用 set_Value 直接复制几何引用（尤其在开启回收游标时易引发内存引用覆盖冲突），应跳过属性循环并通过 buffer.Shape = srcFeature.ShapeCopy 单独赋深拷贝几何副本；\n• 只读系统维护字段（IField.Editable == false）：如系统自动计算维护的周长列 Shape_Length 和面积列 Shape_Area，属性映射循环中必须检查 !field.Editable 并跳过。",
+    "explanation": null
+  },
+  {
+    "id": 54,
+    "chapterId": 6,
+    "chapterTitle": "第六章 空间数据管理",
+    "type": "SHORT_ANSWER",
+    "isCodeQuestion": true,
+    "stem": "阅读下面三段与工作空间（Workspace）相关的 C# 代码片段，回答问题：",
+    "codeSnippet": "// 片段 A\nIWorkspaceFactory wfA = new SdeWorkspaceFactoryClass();\nIWorkspace wsA = wfA.Open(propertySet, 0);\n\n// 片段 B\nIWorkspaceFactory wfB = new ShapefileWorkspaceFactoryClass();\nIWorkspace wsB = wfB.OpenFromFile(pathB, 0);\nIFeatureWorkspace fwsB = wsB as IFeatureWorkspace;\nIFeatureClass fc = fwsB.OpenFeatureClass(nameB);\n\n// 片段 C\nIWorkspaceFactory wfC = new AccessWorkspaceFactoryClass();\nIWorkspaceName wsName = wfC.Create(dirC, dbNameC, null, 0);\nIName nameObj = wsName as IName;\nIWorkspace wsC = (IWorkspace)nameObj.Open();",
+    "subQuestions": [
+      "1. 片段 A、片段 B 和片段 C 各自实现了什么功能？",
+      "2. 在片段 B 中，参数 pathB 应当传入单个 .shp 文件的完整路径，还是包含 .shp 文件的文件夹路径？参数 nameB 传入的又是什么？",
+      "3. 在片段 C 中，为什么调用 wfC.Create(...) 后不能直接作为 IWorkspace 工作空间使用，而必须再转换为 IName 接口并调用 Open() 方法？"
+    ],
+    "imageAsset": null,
+    "options": [],
+    "answer": [],
+    "referenceAnswer": "1. 三段代码的功能：\n• 片段 A：通过连接属性集（IPropertySet）连接并打开企业级地理数据库（ArcSDE / Enterprise GDB）工作空间；\n• 片段 B：打开本地磁盘上的 Shapefile 工作空间，并从中读取打开一个指定的矢量要素类（IFeatureClass）；\n• 片段 C：在指定目录下新建一个个人地理数据库（Access .mdb 文件），并激活打开该数据库的工作空间。\n\n2. 片段 B 的路径参数要求：\n• pathB 必须传入包含 .shp 文件的文件夹路径，而不是单个 .shp 文件的完整路径；\n• nameB 传入的是具体的 Shapefile 文件名（或不含扩展名的要素类名称，如 \"Continents.shp\" 或 \"Continents\"）。\n\n3. 片段 C 需通过 IName.Open() 激活的原因：\n• IWorkspaceFactory.Create 方法在磁盘上创建新数据库后，返回的并不是已连接的工作空间对象 IWorkspace，而是一个轻量级的名称描述符对象 IWorkspaceName（仅记录路径等定位元信息，尚未真正打开数据连接）；\n• 因此必须先将 IWorkspaceName 强制转换为 IName 接口，调用 nameObj.Open() 激活连接后，再强转为 IWorkspace 方可进行后续建表或读写操作。",
+    "explanation": null
+  },
+  {
+    "id": 55,
+    "chapterId": 7,
+    "chapterTitle": "第七章 空间数据编辑",
+    "type": "SHORT_ANSWER",
+    "isCodeQuestion": false,
+    "stem": "在 ArcGIS Engine 二次开发中，实现空间数据编辑有哪两种主要开发途径？若采用自行编写代码的方式控制编辑过程，主要可以使用哪两个核心接口？",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [],
+    "answer": [],
+    "referenceAnswer": "1. 两种主要开发途径：\n• 途径一（调用内置工具）：直接调用 ArcGIS Engine 已经封装好的编辑命令和工具组件（如 ToolbarControl 中内置的 Editor 命令集、ControlsEditingStartCommand、ControlsEditingSketchTool、ControlsEditingSaveCommand 等），开发快速但定制灵活性受限。\n• 途径二（逐步编写代码）：开发者根据业务操作逻辑和交互流程，调用底层 ArcObjects 编辑接口逐步编写自定义编辑代码，灵活性高，可贴合特定业务规则。\n\n2. 自行编写代码的两个核心接口：\n• 利用 IEngineEditor 接口（面向地图控件图层、交互编辑草图与编辑任务的高层编辑管理器单例接口）；\n• 利用 IWorkspaceEdit 接口（面向底层地理数据库或 Shapefile 工作空间会话与事务控制的编辑接口）。",
+    "explanation": null
+  },
+  {
+    "id": 56,
+    "chapterId": 7,
+    "chapterTitle": "第七章 空间数据编辑",
+    "type": "SHORT_ANSWER",
+    "isCodeQuestion": false,
+    "stem": "请简述在 ArcGIS Engine 中使用 IEngineEditor 接口编写空间数据编辑程序的实现思路（核心步骤）。",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [],
+    "answer": [],
+    "referenceAnswer": "使用 IEngineEditor 接口（配合交互编辑任务或编辑操作）实现空间数据编辑的核心流程如下：\n1. 开启编辑会话：获取全局单例 EngineEditor 对象（new EngineEditorClass()），调用 IEngineEditor.StartEditing(workspace, map) 方法打开编辑会话并传入目标工作空间与地图参数；\n2. 设置目标编辑图层：将已启动的 IEngineEditor 接口转换（跳转）为 IEngineEditLayers 接口，调用 SetTargetLayer(featureLayer, 0) 方法指定当前要编辑的目标要素图层及子类型（无子类型传 0）；\n3. 设定当前编辑任务：配合交互式草图编辑工具（如 IEngineEditSketch）时，获取或定义 IEngineEditTask 编辑任务对象（如新建要素或修改要素任务），并将其赋给 IEngineEditor 对象的 CurrentTask 属性；\n4. 执行具体编辑操作：通过交互草图工具完成绘制编辑，或在 StartOperation() 与 StopOperation(menuText) 操作块内通过代码修改要素并调用 feature.Store()；\n5. 保存并停止编辑：调用 IEngineEditor.StopEditing(true) 方法（传入参数 true 表示保存所做的编辑更改，false 表示放弃更改；也可配合 ControlsEditingSaveCommand 保存），正式结束并关闭当前编辑会话。",
+    "explanation": null
+  },
+  {
+    "id": 57,
+    "chapterId": 7,
+    "chapterTitle": "第七章 空间数据编辑",
+    "type": "SHORT_ANSWER",
+    "isCodeQuestion": false,
+    "stem": "请简述在 ArcGIS Engine 中使用 IWorkspaceEdit 接口对工作空间中的要素进行编辑（如修改要素几何节点并保存）的标准程序实现流程。",
+    "codeSnippet": null,
+    "subQuestions": [],
+    "imageAsset": null,
+    "options": [],
+    "answer": [],
+    "referenceAnswer": "使用 IWorkspaceEdit 接口进行底层工作空间数据编辑的标准步骤如下：\n1. 获取工作空间：通过对应的 IWorkspaceFactory 打开或连接到目标空间数据源（如 Shapefile 目录、MDB 或 FileGDB），获取 IWorkspace 对象；\n2. 接口转换：将 IWorkspace 对象强制转换为 IWorkspaceEdit 接口（IWorkspaceEdit wsEdit = workspace as IWorkspaceEdit;）；\n3. 开启编辑会话与编辑操作：\n   ◦ 调用 wsEdit.StartEditing(withUndoRedo) 方法开启当前工作空间的编辑会话；\n   ◦ 调用 wsEdit.StartEditOperation() 方法开启一个具体的原子编辑操作单元（支持撤销/重做与异常时 AbortEditOperation 回滚）；\n4. 修改要素并提交更改：获取目标要素（IFeature），修改其属性或取出几何对象（如通过 IPointCollection 接口对线/面要素增加、移动或移除节点，面要素需保持环闭合），将修改后的几何对象重新赋回 feature.Shape 属性，然后调用 feature.Store() 方法提交更改；\n5. 结束编辑操作与停止编辑会话：\n   ◦ 调用 wsEdit.StopEditOperation() 结束本次编辑操作单元；\n   ◦ 调用 wsEdit.StopEditing(true)（参数 true 表示保存编辑结果，false 表示放弃更改）停止整个工作空间的编辑会话。",
+    "explanation": null
+  },
+  {
+    "id": 58,
+    "chapterId": 8,
+    "chapterTitle": "第八章 栅格计算、三维可视化与空间分析",
+    "type": "SHORT_ANSWER",
+    "isCodeQuestion": true,
+    "stem": "阅读下面一段 ArcGIS Engine C# 代码，回答问题：",
+    "codeSnippet": "IGeoDataset geoD1 = pRasterLayer1.Raster as IGeoDataset;\nIGeoDataset geoD2 = pRasterLayer2.Raster as IGeoDataset;\nif (geoD1 == null || geoD2 == null) return;\n\nIMathOp mathOp = new RasterMathOpsClass() as IMathOp;\nIGeoDataset resultGeo = mathOp.Plus(geoD1, geoD2);\n\nIRasterLayer resultLayer = new RasterLayerClass();\nresultLayer.CreateFromRaster(resultGeo as IRaster);\naxMapControl1.AddLayer(resultLayer as ILayer);\naxMapControl1.ActiveView.Refresh();",
+    "subQuestions": [
+      "1. 这段代码实现了什么栅格分析与显示功能？",
+      "2. 在两幅栅格的重叠区域内，假设某一坐标位置上 geoD1 的像元值为 3，而 geoD2 在同一位置的像元值为 NoData（无数据），那么输出图层在该位置的像元值是多少？为什么？",
+      "3. 若想把需求改为计算两幅栅格的加权和（例如 0.4×栅格1 + 0.6×栅格2），能否直接写成 mathOp.Times(geoD1, 0.4)？请说明原因及一种可行的解决思路。"
+    ],
+    "imageAsset": null,
+    "options": [],
+    "answer": [],
+    "referenceAnswer": "1. 代码整体功能：\n• 提取地图中两个栅格图层的数据集，利用空间分析数学运算接口 IMathOp.Plus 对两幅栅格执行逐像元相加运算，并将生成的运算结果栅格包装为新的栅格图层（IRasterLayer）加载到二维地图控件中刷新显示。\n\n2. 存在 NoData 时的输出结果及原因：\n• 输出像元值为 NoData（无数据），而不是 3。\n• 原因：栅格逐像元代数/数学运算遵循 NoData 传播原则，只要参与运算的任一输入栅格在该位置像元为 NoData，输出栅格对应位置也自动置为 NoData。\n\n3. 能否直接写 mathOp.Times(geoD1, 0.4) 及解决思路：\n• 不能直接这样写，会导致编译报错。原因是 IMathOp.Times(IGeoDataset, IGeoDataset) 的两个输入参数都要求是 IGeoDataset 类型，不能直接传入 double 数值常数。\n• 可行解决思路：可改用 IMapAlgebraOp 接口执行地图代数表达式（如绑定两个栅格后执行 \"[r1] * 0.4 + [r2] * 0.6\"）；或者先通过 IRasterMakerOp.MakeConstant 生成常量栅格（IGeoDataset）后再调用 IMathOp.Times 与 Plus（也可通过 IPixelBlock 读取像元数组逐像元计算）。",
+    "explanation": null
+  },
+  {
+    "id": 59,
+    "chapterId": 8,
+    "chapterTitle": "第八章 栅格计算、三维可视化与空间分析",
+    "type": "SHORT_ANSWER",
+    "isCodeQuestion": true,
+    "stem": "阅读下面一段三维场景分析的 C# 代码，回答问题：",
+    "codeSnippet": "IGeoDataset surfGeo = pLayerA.Raster as IGeoDataset;\nIGeoDataset obsGeo = pLayerB as IGeoDataset;\n\nISurfaceOp surfaceOp = new RasterSurfaceOpClass();\nIGeoDataset resultGeo = surfaceOp.Visibility(\n    surfGeo,\n    obsGeo,\n    esriGeoAnalysisVisibilityEnum.esriGeoAnalysisVisibilityFrequency);\n\nIRasterLayer resultLayer = new RasterLayerClass();\nresultLayer.CreateFromRaster(resultGeo as IRaster);\naxSceneControl1.Scene.AddLayer(resultLayer as ILayer);\naxSceneControl1.SceneGraph.RefreshViewers();",
+    "subQuestions": [
+      "1. 这段代码实现了什么空间分析功能？",
+      "2. 代码中的输入对象 pLayerA 和 pLayerB 分别代表什么数据？若 pLayerB 是矢量要素图层，它的要素几何类型应当是什么？",
+      "3. 参数 esriGeoAnalysisVisibilityFrequency 的作用是什么？最终加载到 SceneControl 中的分析结果图层（resultLayer）是栅格图层还是矢量图层？"
+    ],
+    "imageAsset": null,
+    "options": [],
+    "answer": [],
+    "referenceAnswer": "1. 代码整体功能：\n• 基于地形表面栅格与观察者图层，使用 ISurfaceOp.Visibility 执行通视分析（视域分析），并将计算得到的通视结果加载到三维场景控件（SceneControl）中刷新显示。\n\n2. pLayerA 与 pLayerB 的数据含义及几何要求：\n• pLayerA 代表地形高程表面栅格图层（IRasterLayer，如 DEM 数据）；\n• pLayerB 代表观察者图层（如观察点矢量图层 IFeatureLayer）；\n• 若 pLayerB 为矢量要素图层，其要素几何类型必须是点要素（Point）或折线要素（Polyline）（实验中常用点要素表示观察点，不支持面要素）。\n\n3. 枚举参数含义与输出结果类型：\n• esriGeoAnalysisVisibilityFrequency 表示按“可视频次（Frequency）”模式计算视域，即记录地形表面每个像元能够被多少个观察位置看到（值为 0 表示不可见，大于 0 表示可见的观察点数量）；\n• 最终生成的 resultLayer 是栅格图层（IRasterLayer）。",
+    "explanation": null
+  }
+]

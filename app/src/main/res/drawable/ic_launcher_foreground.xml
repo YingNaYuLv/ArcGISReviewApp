@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- GIS stacked layers emblem -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,28 L80,41 L54,54 L28,41 Z" />
+    <path
+        android:fillColor="#B2E5DC"
+        android:pathData="M31.5,52.5 L54,63.75 L76.5,52.5 L80,54.25 L54,67.25 L28,54.25 Z" />
+    <path
+        android:fillColor="#7FD1C3"
+        android:pathData="M31.5,63.5 L54,74.75 L76.5,63.5 L80,65.25 L54,78.25 L28,65.25 Z" />
+</vector>

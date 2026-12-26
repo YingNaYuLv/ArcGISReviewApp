@@ -1,0 +1,60 @@
+name: Build Android APK
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Set up Gradle 8.9
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+
+      - name: Run unit tests & build Release APK
+        run: gradle testDebugUnitTest assembleRelease --stacktrace --no-daemon
+
+      - name: Prepare APK artifact
+        run: |
+          mkdir -p dist
+          cp app/build/outputs/apk/release/app-release.apk dist/ArcGIS-Engine-Review-v1.0.0.apk
+          ls -lh dist/
+
+      - name: Upload APK Workflow Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ArcGIS-Engine-Review-APK
+          path: dist/ArcGIS-Engine-Review-v1.0.0.apk
+          if-no-files-found: error
+
+      - name: Publish GitHub Release
+        if: github.event_name == 'push'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.0
+          name: ArcGIS Engine 复习刷题 App v1.0.0
+          body: |
+            纯离线《地理信息系统二次开发 / ArcGIS Engine》期末冲刺刷题 App（59 题精编版）。
+            - 内置全部 59 道题（单选 39 / 多选 4 / 判断 6 / 简答 10，含 C# 代码阅读题与 5 张高清原图）
+            - 考前压缩记忆曲线调度（目标考试日期：2027-01-04）
+            - 无联网权限、本地 Room 数据库持久化、浅色/深色主题切换
+          files: dist/ArcGIS-Engine-Review-v1.0.0.apk
+          make_latest: "true"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
